@@ -1,0 +1,53 @@
+### Getting all blogs
+GET http://localhost:3003/api/blogs
+
+### Getting all users
+GET http://localhost:3003/api/users
+
+
+
+### Create new user
+POST http://localhost:3003/api/users
+Content-Type: application/json
+
+{
+    "username": "number1",
+    "name": "First User",
+    "password": "password"
+}
+
+### Creating a different user
+POST http://localhost:3003/api/users
+Content-Type: application/json
+
+{
+    "username": "number2",
+    "name": "Second User",
+    "password": "password"
+}
+
+### Login 
+POST http://localhost:3003/api/login
+Content-Type: application/json
+
+{
+    "username": "number2",
+    "password": "password"
+}
+
+### POSTING
+POST http://localhost:3003/api/blogs
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im51bWJlcjIiLCJpZCI6IjY5NjE2NjYyNzk4Y2MxNTg2NmM0OGU4MyIsImlhdCI6MTc2Nzk5MjA5OSwiZXhwIjoxNzY3OTk1Njk5fQ.r0sL8QRCwmfV424eyYF1Z_XDK2hPFcu55mO4DVG_uEY
+
+{
+    "title": "Testing",
+    "author": "Jane Doe",
+    "url": "example123.com",
+    "user": "69616662798cc15866c48e83",
+    "likes": 20
+}
+
+### Deleting post
+DELETE  http://localhost:3003/api/blogs/69616662798cc15866c48e83
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im51bWJlcjIiLCJpZCI6IjY5NjE2NjYyNzk4Y2MxNTg2NmM0OGU4MyIsImlhdCI6MTc2Nzk5MjA5OSwiZXhwIjoxNzY3OTk1Njk5fQ.r0sL8QRCwmfV424eyYF1Z_XDK2hPFcu55mO4DVG_uEY

@@ -1,0 +1,86 @@
+### Getting all notes
+GET http://localhost:3001/api/notes
+
+### Deleting note
+DELETE http://localhost:3001/api/notes/2
+
+###
+POST  http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "Postman 1233",
+    "important": true
+}
+
+
+###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "1233",
+    "important": true
+}
+
+
+### Creating new user
+POST http://localhost:3001/api/users
+Content-Type: application/json
+
+{
+    "username": "root",
+    "name": "Superuser",
+    "password": "salainen"
+}
+
+### Creating another user
+POST http://localhost:3001/api/users
+Content-Type: application/json
+
+{
+    "username": "mluukkai",
+    "name": "matti Luukainen",
+    "password": "salainen"
+}
+
+### Creating note
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "User id of the creator is at the start sent along the request",
+    "important": true,
+    "userId": "695e8baf5aac5edeb7bc07aa"
+}
+
+### Creating another note
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+    "content": "This is the right one",
+    "important": true,
+    "userId": "695fc0d6bc66933f14ef2319"
+}
+
+
+### Login
+POST http://localhost:3001/api/login
+Content-Type: application/json
+
+{
+    "username": "mluukkai",
+    "password": "salainen"
+}
+
+
+### Making notes with authorisation
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1sdXVra2FpIiwiaWQiOiI2OTVmYzBkNmJjNjY5MzNmMTRlZjIzMTkiLCJpYXQiOjE3Njc4ODMzMDN9.WHN-p6rup1koILOlutENvVwMG51YdMrsX8IFQKF7jwg
+
+{
+    "content": "Single page apps use token based auth",
+    "important": false
+}

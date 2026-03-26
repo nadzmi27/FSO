@@ -1,0 +1,32 @@
+### 
+GET http://localhost:3001/api/persons
+
+### Delete
+DELETE http://localhost:3001/api/persons/2
+
+### Posting new data
+POST http://localhost:3001/api/persons
+Content-Type: application/json
+
+{
+    "name": "Nadzmi",
+    "number": "123"
+}
+
+### Posting data with existing name
+POST http://localhost:3001/api/persons
+Content-Type: application/json
+
+{
+    "name": "Arto Hellas",
+    "number": "123"
+}
+
+### 
+POST http://localhost:3001/api/persons
+Content-Type: application/json
+
+{
+    "name": "Ar",
+    "number": "123"
+}
